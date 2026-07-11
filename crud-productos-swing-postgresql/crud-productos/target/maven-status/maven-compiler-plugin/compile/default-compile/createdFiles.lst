@@ -1,0 +1,12 @@
+com\universidad\crud\model\Producto.class
+com\universidad\crud\ui\LoginFrame$1.class
+com\universidad\crud\dao\UsuarioDAO.class
+com\universidad\crud\model\Usuario.class
+com\universidad\crud\util\PasswordUtil.class
+com\universidad\crud\config\EnvConfig.class
+com\universidad\crud\dao\ProductoDAO.class
+com\universidad\crud\Main.class
+com\universidad\crud\ui\MainFrame$1.class
+com\universidad\crud\db\ConexionBD.class
+com\universidad\crud\ui\LoginFrame.class
+com\universidad\crud\ui\MainFrame.class
